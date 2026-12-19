@@ -5,7 +5,6 @@ import {
   Instagram,
   Linkedin,
   Mail,
-  Play,
   Twitter,
   Youtube,
 } from "lucide-react";
@@ -25,7 +24,6 @@ import {
   experience,
   freelance,
   profile,
-  recents,
   stats,
 } from "@/data/portfolio";
 
@@ -423,106 +421,6 @@ export default function HomePage() {
           </div>
         </section>
 
-        {/* NOTES & DEMOS */}
-        <section
-          id="recents"
-          className="border-t py-24"
-          style={{ borderColor: "var(--border-subtle)" }}
-        >
-          <div className="shell">
-            <SectionHeader
-              eyebrow="05 / NOTES & DEMOS"
-              title="Writing & Walkthroughs"
-              subtitle="Technical notes, demos, and dev logs coming soon."
-            />
-
-            <div className="grid gap-8 md:grid-cols-2">
-              <ScrollReveal delay={0}>
-                <div>
-                  <h3
-                    className="mb-4 font-mono text-xs uppercase tracking-widest"
-                    style={{ color: "var(--text-faint)" }}
-                  >
-                    Notes
-                  </h3>
-                  <div
-                    className="divide-y overflow-hidden rounded-2xl border"
-                    style={{
-                      borderColor: "var(--border)",
-                      backgroundColor: "var(--surface)",
-                    }}
-                  >
-                    {recents.blog.map((post) => (
-                      <a
-                        key={post.title}
-                        href={post.href}
-                        className="group flex items-center justify-between gap-4 p-5 transition-all hover:pl-7"
-                        style={{ borderColor: "var(--border)" }}
-                      >
-                        <span
-                          className="text-sm font-medium"
-                          style={{ color: "var(--text-secondary)" }}
-                        >
-                          {post.title}
-                        </span>
-                        <span
-                          className="shrink-0 font-mono text-xs"
-                          style={{ color: "var(--text-faint)" }}
-                        >
-                          {post.date}
-                        </span>
-                      </a>
-                    ))}
-                  </div>
-                </div>
-              </ScrollReveal>
-
-              <ScrollReveal delay={100}>
-                <div>
-                  <h3
-                    className="mb-4 font-mono text-xs uppercase tracking-widest"
-                    style={{ color: "var(--text-faint)" }}
-                  >
-                    Demos
-                  </h3>
-                  <div
-                    className="divide-y overflow-hidden rounded-2xl border"
-                    style={{
-                      borderColor: "var(--border)",
-                      backgroundColor: "var(--surface)",
-                    }}
-                  >
-                    {recents.videos.map((video) => (
-                      <a
-                        key={video.title}
-                        href={video.href}
-                        className="group flex items-center justify-between gap-4 p-5 transition-all hover:pl-7"
-                        style={{ borderColor: "var(--border)" }}
-                      >
-                        <span
-                          className="inline-flex items-center gap-3 text-sm font-medium"
-                          style={{ color: "var(--text-secondary)" }}
-                        >
-                          <Play
-                            className="h-3.5 w-3.5 shrink-0 transition-transform group-hover:scale-125"
-                            style={{ color: "var(--accent)" }}
-                          />
-                          {video.title}
-                        </span>
-                        <span
-                          className="shrink-0 font-mono text-xs"
-                          style={{ color: "var(--text-faint)" }}
-                        >
-                          {video.meta}
-                        </span>
-                      </a>
-                    ))}
-                  </div>
-                </div>
-              </ScrollReveal>
-            </div>
-          </div>
-        </section>
       </main>
 
       <footer

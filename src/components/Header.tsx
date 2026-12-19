@@ -11,7 +11,6 @@ const NAV_ITEMS = [
   { id: "products", label: "projects", href: "#products" },
   { id: "freelance", label: "collaborations", href: "#freelance" },
   { id: "stats", label: "snapshot", href: "#stats" },
-  { id: "recents", label: "notes", href: "#recents" },
 ];
 
 export default function Header() {
