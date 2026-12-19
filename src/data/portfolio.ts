@@ -14,9 +14,9 @@ export const profile = {
   socials: [
     { name: "GitHub", href: "https://github.com/Flick-Works" },
     { name: "LinkedIn", href: "#" },
-    { name: "X", href: "#" },
+    { name: "X", href: "https://x.com/FlickForReal69" },
     { name: "YouTube", href: "#" },
-    { name: "Instagram", href: "#" },
+    { name: "Instagram", href: "https://instagram.com/Vansh._.patel31" },
     { name: "Email", href: "mailto:hello@vanshpatel.dev" },
   ],
 };
