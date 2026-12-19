@@ -1,37 +1,45 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef } from "react";
 
 export default function ScrollProgress() {
-  const [pct, setPct] = useState(0);
+  const barRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    const onScroll = () => {
-      const scrollTop = window.scrollY;
+    let rafId = 0;
+
+    const update = () => {
+      const el = barRef.current;
+      if (!el) return;
+      const scrollTop = window.scrollY || document.documentElement.scrollTop;
       const docHeight =
         document.documentElement.scrollHeight - window.innerHeight;
-      if (docHeight <= 0) {
-        setPct(0);
-        return;
-      }
-      setPct(Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)));
+      const ratio = docHeight > 0 ? Math.min(1, Math.max(0, scrollTop / docHeight)) : 0;
+      el.style.transform = `scaleX(${ratio.toFixed(4)})`;
     };
 
-    onScroll();
+    const onScroll = () => {
+      cancelAnimationFrame(rafId);
+      rafId = requestAnimationFrame(update);
+    };
+
+    update();
     window.addEventListener("scroll", onScroll, { passive: true });
     window.addEventListener("resize", onScroll);
     return () => {
+      cancelAnimationFrame(rafId);
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
     };
   }, []);
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[2px] bg-transparent">
+    <div className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-[2.5px] bg-transparent">
       <div
-        className="h-full transition-[width] duration-75 ease-out"
+        ref={barRef}
+        className="h-full w-full origin-left will-change-transform"
         style={{
-          width: `${pct}%`,
+          transform: "scaleX(0)",
           backgroundColor: "var(--accent)",
           boxShadow: "0 0 10px var(--accent)",
         }}
