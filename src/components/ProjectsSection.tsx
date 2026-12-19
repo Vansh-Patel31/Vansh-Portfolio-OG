@@ -41,6 +41,7 @@ function matchesCategory(stack: string[], category: Category) {
 export default function ProjectsSection() {
   const [active, setActive] = useState<Category>("All");
   const [currentIdx, setCurrentIdx] = useState(0);
+  const [isMobile, setIsMobile] = useState(false);
   const listRef = useRef<HTMLDivElement>(null);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
 
@@ -55,9 +56,10 @@ export default function ProjectsSection() {
 
     const updateCards = () => {
       const container = listRef.current;
-      const isDesktop = window.innerWidth >= 768;
+      const mobile = window.innerWidth < 768;
+      setIsMobile((prev) => (prev === mobile ? prev : mobile));
 
-      if (!container || !isDesktop || filtered.length <= 1) {
+      if (!container || filtered.length <= 1) {
         cardRefs.current.forEach((el) => {
           if (el) {
             el.style.transform = "none";
@@ -79,13 +81,16 @@ export default function ProjectsSection() {
       const nearest = Math.round(scrollProgress);
       setCurrentIdx((prev) => (prev === nearest ? prev : nearest));
 
+      const scaleStep = mobile ? 0.04 : 0.05;
+      const brightnessStep = mobile ? 0.18 : 0.22;
+
       for (let i = 0; i < total; i++) {
         const el = cardRefs.current[i];
         if (!el) continue;
 
         const cardsAbove = Math.max(0, scrollProgress - i);
-        const scale = Math.max(0.84, 1 - cardsAbove * 0.05);
-        const brightness = Math.max(0.4, 1 - cardsAbove * 0.22);
+        const scale = Math.max(0.84, 1 - cardsAbove * scaleStep);
+        const brightness = Math.max(0.45, 1 - cardsAbove * brightnessStep);
 
         el.style.transform =
           cardsAbove > 0.001 ? `scale(${scale.toFixed(4)})` : "none";
@@ -186,12 +191,12 @@ export default function ProjectsSection() {
           </div>
         </ScrollReveal>
 
-        {/* Sticky stacking deck container */}
-        <div ref={listRef} className="flex flex-col gap-6 md:gap-0">
+        {/* Sticky stacking deck container — enabled on BOTH mobile & desktop */}
+        <div ref={listRef} className="flex flex-col">
           {filtered.map((product, idx) => (
             <div
               key={product.name}
-              className="md:sticky md:top-0 md:flex md:h-svh md:items-center"
+              className="sticky top-0 flex h-svh items-center"
             >
               <div
                 ref={(el) => {
@@ -199,8 +204,7 @@ export default function ProjectsSection() {
                 }}
                 className="relative w-full origin-top will-change-transform"
                 style={{
-                  top: `${idx * 1.25}rem`,
-                  transition: "transform 60ms linear, filter 60ms linear",
+                  top: `${idx * (isMobile ? 0.85 : 1.25)}rem`,
                 }}
               >
                 <article
@@ -213,7 +217,7 @@ export default function ProjectsSection() {
                 >
                   {/* Visual preview panel */}
                   <div
-                    className="relative flex min-h-[220px] flex-col justify-between overflow-hidden border-b p-8 md:border-b-0 md:border-r md:p-10"
+                    className="relative flex min-h-[160px] flex-col justify-between overflow-hidden border-b p-6 sm:min-h-[190px] md:min-h-0 md:border-b-0 md:border-r md:p-10"
                     style={{
                       borderColor: "var(--border)",
                       backgroundColor: "var(--surface-alt)",
@@ -240,7 +244,7 @@ export default function ProjectsSection() {
                       </span>
                     </div>
 
-                    <div className="relative z-10 my-8">
+                    <div className="relative z-10 my-5 md:my-8">
                       <p
                         className="font-mono text-xs"
                         style={{ color: "var(--text-faint)" }}
@@ -248,7 +252,7 @@ export default function ProjectsSection() {
                         github.com/{profile.githubUsername}/
                       </p>
                       <p
-                        className="font-display mt-1 text-3xl font-bold tracking-tight transition-transform duration-500 group-hover:translate-x-1 md:text-5xl"
+                        className="font-display mt-1 text-2xl font-bold tracking-tight transition-transform duration-500 group-hover:translate-x-1 sm:text-3xl md:text-5xl"
                         style={{ color: "var(--text)" }}
                       >
                         {product.name}
@@ -268,18 +272,18 @@ export default function ProjectsSection() {
                   </div>
 
                   {/* Details panel */}
-                  <div className="flex flex-col justify-between p-7 md:p-10">
+                  <div className="flex flex-col justify-between p-6 md:p-10">
                     <div>
                       <div className="flex items-start justify-between gap-4">
                         <div>
                           <h3
-                            className="font-display text-2xl font-bold tracking-tight md:text-3xl"
+                            className="font-display text-xl font-bold tracking-tight sm:text-2xl md:text-3xl"
                             style={{ color: "var(--text)" }}
                           >
                             {product.name}
                           </h3>
                           <p
-                            className="mt-1.5 font-mono text-xs"
+                            className="mt-1 font-mono text-xs md:mt-1.5"
                             style={{ color: "var(--accent)" }}
                           >
                             {product.subtitle}
@@ -302,17 +306,17 @@ export default function ProjectsSection() {
                       </div>
 
                       <p
-                        className="mt-5 text-sm leading-relaxed md:text-base"
+                        className="mt-3.5 text-sm leading-relaxed md:mt-5 md:text-base"
                         style={{ color: "var(--text-muted)" }}
                       >
                         {product.description}
                       </p>
 
-                      <div className="mt-6 flex flex-wrap gap-2">
+                      <div className="mt-4 flex flex-wrap gap-1.5 md:mt-6 md:gap-2">
                         {product.stack.map((tech) => (
                           <span
                             key={tech}
-                            className="rounded-md border px-2.5 py-1 font-mono text-[11px]"
+                            className="rounded-md border px-2 py-0.5 font-mono text-[10px] md:px-2.5 md:py-1 md:text-[11px]"
                             style={{
                               borderColor: "var(--border)",
                               backgroundColor: "var(--chip-bg)",
@@ -325,13 +329,13 @@ export default function ProjectsSection() {
                       </div>
                     </div>
 
-                    <div className="mt-8 flex flex-wrap items-center gap-3">
+                    <div className="mt-5 flex flex-wrap items-center gap-2.5 md:mt-8 md:gap-3">
                       <Magnetic strength={0.2}>
                         <a
                           href={product.live}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center gap-1.5 rounded-lg px-4 py-2.5 text-xs font-semibold transition-opacity hover:opacity-90"
+                          className="inline-flex items-center gap-1.5 rounded-lg px-4 py-2 text-xs font-semibold transition-opacity hover:opacity-90 md:py-2.5"
                           style={{
                             backgroundColor: "var(--accent)",
                             color: "var(--accent-fg)",
@@ -346,7 +350,7 @@ export default function ProjectsSection() {
                           href={product.github}
                           target="_blank"
                           rel="noreferrer"
-                          className="inline-flex items-center gap-1.5 rounded-lg border px-4 py-2.5 text-xs font-medium transition-opacity hover:opacity-85"
+                          className="inline-flex items-center gap-1.5 rounded-lg border px-4 py-2 text-xs font-medium transition-opacity hover:opacity-85 md:py-2.5"
                           style={{
                             borderColor: "var(--border-strong)",
                             backgroundColor: "var(--chip-bg)",
