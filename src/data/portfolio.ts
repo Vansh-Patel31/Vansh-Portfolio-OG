@@ -41,48 +41,26 @@ export const experience = [
 
 export const products = [
   {
-    name: "Flick-a-Verse",
-    subtitle: "Full-Stack Web & Mobile Ecosystem",
+    name: "Flick-Pos-Website",
+    subtitle: "Point-of-Sale Web Platform",
     description:
-      "A unified platform spanning web and mobile clients (Flick-a-Verse & Flick-A-Verse-Mobile) designed for seamless cross-device experiences.",
-    stack: ["TypeScript", "React", "Next.js", "Mobile", "Node.js", "REST API"],
-    github: "https://github.com/Flick-Works/Flick-a-Verse",
-    live: "https://github.com/Flick-Works/Flick-a-Verse",
+      "A modern web companion and storefront for the Flick POS system, built for fast billing workflows, product management, and clean dark-mode usability.",
+    stack: ["TypeScript", "React", "Next.js", "Tailwind CSS", "POS"],
+    github: "https://github.com/Flick-Works/Flick-Pos-Website",
+    live: "https://github.com/Flick-Works/Flick-Pos-Website",
     accent: "01",
-    tag: "WEB + MOBILE",
+    tag: "WEB APP",
   },
   {
     name: "Vansh_BloodSync",
     subtitle: "Blood Donation & Coordination Platform",
     description:
       "A community-focused application connecting donors and recipients with fast search, availability tracking, and clean emergency workflows.",
-    stack: ["TypeScript", "React", "Node.js", "Database", "Tailwind CSS"],
+    stack: ["PHP", "MySQL", "JavaScript", "Google Maps API", "Web"],
     github: "https://github.com/Flick-Works/Vansh_BloodSync",
     live: "https://github.com/Flick-Works/Vansh_BloodSync",
     accent: "02",
     tag: "HEALTHCARE",
-  },
-  {
-    name: "Flick-Pos-Desktop",
-    subtitle: "Point-of-Sale Desktop Application",
-    description:
-      "A fast, reliable desktop POS system built for retail billing, inventory management, and day-to-day store operations.",
-    stack: ["Desktop", "TypeScript", "UI/UX", "Billing", "Inventory"],
-    github: "https://github.com/Flick-Works/Flick-Pos-Desktop",
-    live: "https://github.com/Flick-Works/Flick-Pos-Desktop",
-    accent: "03",
-    tag: "DESKTOP APP",
-  },
-  {
-    name: "Flick_Android",
-    subtitle: "Native Android Client",
-    description:
-      "Dedicated Android application delivering smooth mobile navigation, responsive layouts, and native device integration.",
-    stack: ["Android", "Mobile", "Kotlin/Java", "REST API"],
-    github: "https://github.com/Flick-Works/Flick_Android",
-    live: "https://github.com/Flick-Works/Flick_Android",
-    accent: "04",
-    tag: "ANDROID",
   },
 ];
 
