@@ -88,28 +88,76 @@ export const products = [
 
 export const freelance = [
   {
-    title: "Vansh Internship Portal",
-    category: "Web Application",
+    title: "Faruqi Traders",
+    category: "Import / Export Website",
     description:
-      "Custom internship showcase and project management repository documenting real-world engineering tasks and deliverables.",
-    stack: ["Web", "GitHub", "Clean UI"],
-    live: "https://github.com/Flick-Works/Vansh_Internship",
+      "Commercial scrap import-export website built for Faruqi Traders with clean navigation, service showcase, and direct business inquiries.",
+    stack: ["Web", "Responsive UI", "Business Site"],
+    live: "https://faruqi.mksoftservice.com/",
     quote:
-      "Clean, responsive, and delivered right on time with great attention to UI details.",
-    author: "Project Review",
-    role: "Flick-Works",
+      "Delivered live for MK SOFT. SERVICE client operations.",
+    author: "Internship Project",
+    role: "MK SOFT. SERVICE",
   },
   {
-    title: "Flick-A-Verse Mobile",
-    category: "Mobile Application",
+    title: "Aarud Shipping",
+    category: "Shipping & Logistics",
     description:
-      "Companion mobile experience engineered to keep users connected with the Flick-a-Verse ecosystem on the go.",
-    stack: ["Mobile", "UI/UX", "Cross-Platform"],
-    live: "https://github.com/Flick-Works/Flick-A-Verse-Mobile",
+      "Corporate shipping and logistics website presenting freight services, company profile, and streamlined contact workflows.",
+    stack: ["Web", "Logistics", "Responsive UI"],
+    live: "https://aarudshipping.com/",
     quote:
-      "Smooth interactions, crisp typography, and a focused dark-mode layout that feels modern.",
-    author: "Client Feedback",
-    role: "Product Team",
+      "Built and shipped for live shipping & logistics operations.",
+    author: "Internship Project",
+    role: "MK SOFT. SERVICE",
+  },
+  {
+    title: "Pinak Shipping",
+    category: "Shipping & Logistics",
+    description:
+      "Professional maritime and logistics web presence designed for clarity, speed, and mobile-first browsing.",
+    stack: ["Web", "Logistics", "Mobile-First"],
+    live: "https://pinakshipping.com/",
+    quote:
+      "Clean, responsive corporate site built during internship.",
+    author: "Internship Project",
+    role: "MK SOFT. SERVICE",
+  },
+  {
+    title: "AfroIndia Shipping",
+    category: "Shipping & Logistics",
+    description:
+      "International shipping and cargo website connecting trade routes with structured service pages and inquiry forms.",
+    stack: ["Web", "International Trade", "Clean UI"],
+    live: "https://afroindiashipping.com/",
+    quote:
+      "Delivered for international shipping and cargo operations.",
+    author: "Internship Project",
+    role: "MK SOFT. SERVICE",
+  },
+  {
+    title: "KGK Jodi Junction",
+    category: "Community & Web Platform",
+    description:
+      "Custom web platform built for KGK Jodi Junction with an accessible layout and smooth user experience across devices.",
+    stack: ["Web", "Platform", "Responsive UI"],
+    live: "https://kgkjodijunction.com/",
+    quote:
+      "Live production website delivered for client launch.",
+    author: "Internship Project",
+    role: "MK SOFT. SERVICE",
+  },
+  {
+    title: "Bansal Cargo Movers",
+    category: "Cargo & Transport",
+    description:
+      "Business website for Bansal Cargo Movers highlighting freight movement, transport services, and fast customer contact.",
+    stack: ["Web", "Cargo", "Business Site"],
+    live: "https://bansalcargomovers.com/",
+    quote:
+      "Production website shipped during internship at MK SOFT. SERVICE.",
+    author: "Internship Project",
+    role: "MK SOFT. SERVICE",
   },
 ];
 
