@@ -47,7 +47,7 @@ export const products = [
       "A modern web companion and storefront for the Flick POS system, built for fast billing workflows, product management, and clean dark-mode usability.",
     stack: ["TypeScript", "React", "Next.js", "Tailwind CSS", "POS"],
     github: "https://github.com/Flick-Works/Flick-Pos-Website",
-    live: "https://github.com/Flick-Works/Flick-Pos-Website",
+    live: "https://flick-works.github.io/Flick-Pos-Website/",
     accent: "01",
     tag: "WEB APP",
   },

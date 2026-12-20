@@ -88,7 +88,7 @@ export default function HeroSection() {
         {/* Dark mode: seamless radial blend | Light mode: crisp rounded gallery card */}
         <div
           ref={photoRef}
-          className="hero-enter-photo relative w-full max-w-[290px] will-change-transform sm:max-w-[330px] md:max-w-[360px]"
+          className="hero-enter-photo relative w-full max-w-[240px] will-change-transform sm:max-w-[310px] md:max-w-[360px]"
         >
           <div className="hero-portrait-frame relative aspect-[4/5] w-full">
             <img
@@ -102,7 +102,7 @@ export default function HeroSection() {
         {/* Bold editorial display name */}
         <h1
           ref={titleRef}
-          className="hero-enter-title hero-title font-display relative z-20 mt-4 select-none text-center text-[12.5vw] font-bold uppercase leading-[0.9] tracking-[-0.04em] will-change-transform sm:text-[9.5vw] md:mt-5 md:text-[5.8rem] lg:text-[6.8rem] md:whitespace-nowrap"
+          className="hero-enter-title hero-title font-display relative z-20 mt-6 select-none text-center text-[11vw] font-bold uppercase leading-[0.95] tracking-[-0.04em] will-change-transform sm:mt-5 sm:text-[9.5vw] md:text-[5.8rem] lg:text-[6.8rem] md:whitespace-nowrap"
         >
           <span className="mr-[0.18em]" style={{ color: "var(--text)" }}>
             {profile.firstName}
