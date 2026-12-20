@@ -141,12 +141,6 @@ export const freelance = [
 
 export const stats = [
   {
-    value: "6+",
-    label: "Top Repositories",
-    sub: "github.com/Flick-Works",
-    href: "https://github.com/Flick-Works",
-  },
-  {
     value: "3",
     label: "Platforms Shipped",
     sub: "Web, Mobile & Desktop",

@@ -378,7 +378,7 @@ export default function HomePage() {
               subtitle="Highlights from my code, platforms, and workflow."
             />
 
-            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
               {stats.map((stat, idx) => (
                 <ScrollReveal key={stat.label} delay={idx * 80}>
                   <SpotlightCard
@@ -432,7 +432,7 @@ export default function HomePage() {
             className="font-mono text-xs"
             style={{ color: "var(--text-faint)" }}
           >
-            © 2026 {profile.fullName} · Built with Next.js & Tailwind
+            © 2026 {profile.fullName}
           </p>
           <div className="flex items-center gap-3">
             {profile.socials.map((s) => (
