@@ -141,10 +141,10 @@ export const freelance = [
 
 export const stats = [
   {
-    value: "3",
+    value: "10+",
     label: "Platforms Shipped",
     sub: "Web, Mobile & Desktop",
-    href: "https://github.com/Flick-Works",
+    href: "#freelance",
   },
   {
     value: "100%",
