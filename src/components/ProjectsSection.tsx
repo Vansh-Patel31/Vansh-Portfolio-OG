@@ -245,18 +245,33 @@ export default function ProjectsSection() {
                     </div>
 
                     <div className="relative z-10 my-5 md:my-8">
-                      <p
-                        className="font-mono text-xs"
-                        style={{ color: "var(--text-faint)" }}
-                      >
-                        github.com/{profile.githubUsername}/
-                      </p>
-                      <p
-                        className="font-display mt-1 text-2xl font-bold tracking-tight transition-transform duration-500 group-hover:translate-x-1 sm:text-3xl md:text-5xl"
-                        style={{ color: "var(--text)" }}
-                      >
-                        {product.name}
-                      </p>
+                      {"image" in product && product.image ? (
+                        <div
+                          className="overflow-hidden rounded-xl border shadow-xl transition-transform duration-500 group-hover:scale-[1.02]"
+                          style={{ borderColor: "var(--border)" }}
+                        >
+                          <img
+                            src={product.image as string}
+                            alt={`${product.name} dashboard preview`}
+                            className="h-auto w-full object-cover"
+                          />
+                        </div>
+                      ) : (
+                        <>
+                          <p
+                            className="font-mono text-xs"
+                            style={{ color: "var(--text-faint)" }}
+                          >
+                            github.com/{profile.githubUsername}/
+                          </p>
+                          <p
+                            className="font-display mt-1 text-2xl font-bold tracking-tight transition-transform duration-500 group-hover:translate-x-1 sm:text-3xl md:text-5xl"
+                            style={{ color: "var(--text)" }}
+                          >
+                            {product.name}
+                          </p>
+                        </>
+                      )}
                     </div>
 
                     <div
