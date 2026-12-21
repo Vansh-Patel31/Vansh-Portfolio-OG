@@ -248,12 +248,22 @@ export default function ProjectsSection() {
                       {"image" in product && product.image ? (
                         <div
                           className="overflow-hidden rounded-xl border shadow-xl transition-transform duration-500 group-hover:scale-[1.02]"
-                          style={{ borderColor: "var(--border)" }}
+                          style={{
+                            borderColor: "var(--border)",
+                            backgroundColor:
+                              "imageFit" in product && product.imageFit === "contain"
+                                ? "#111111"
+                                : undefined,
+                          }}
                         >
                           <img
                             src={product.image as string}
                             alt={`${product.name} preview`}
-                            className="aspect-[16/10] w-full object-cover object-top"
+                            className={`aspect-[16/10] w-full ${
+                              "imageFit" in product && product.imageFit === "contain"
+                                ? "object-contain p-4"
+                                : "object-cover object-top"
+                            }`}
                           />
                         </div>
                       ) : (

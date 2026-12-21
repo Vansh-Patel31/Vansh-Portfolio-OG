@@ -51,6 +51,7 @@ export const products = [
     accent: "01",
     tag: "ANDROID APP",
     image: "/flick-a-verse-logo.jpg",
+    imageFit: "contain",
   },
   {
     name: "Vansh_BloodSync",
