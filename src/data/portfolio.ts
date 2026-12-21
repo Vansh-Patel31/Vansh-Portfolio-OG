@@ -41,16 +41,15 @@ export const experience = [
 
 export const products = [
   {
-    name: "Flick-Pos-Website",
-    subtitle: "Point-of-Sale Web Platform",
+    name: "Flick-A-Verse Mobile",
+    subtitle: "Native Android Series & Watchlist Tracker",
     description:
-      "A modern web companion and storefront for the Flick POS system, built for fast billing workflows, product management, and clean dark-mode usability.",
-    stack: ["TypeScript", "React", "Next.js", "Tailwind CSS", "POS"],
-    github: "https://github.com/Flick-Works/Flick-Pos-Website",
-    live: "https://flick-works.github.io/Flick-Pos-Website/",
+      "A sleek native Android app built with Kotlin, Jetpack Compose, and Firebase — featuring cloud sync, offline caching, TVMaze search & autofill, and Google Sign-In.",
+    stack: ["Kotlin", "Jetpack Compose", "Firebase", "TVMaze API", "Android"],
+    github: "https://github.com/Flick-Works/Flick-A-Verse-Mobile",
+    live: "https://github.com/Flick-Works/Flick-A-Verse-Mobile",
     accent: "01",
-    tag: "WEB APP",
-    image: "/flick-pos-preview.png",
+    tag: "ANDROID APP",
   },
   {
     name: "Vansh_BloodSync",
