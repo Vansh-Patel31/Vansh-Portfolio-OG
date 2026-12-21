@@ -88,7 +88,7 @@ export default function HeroSection() {
         {/* Dark mode: seamless radial blend | Light mode: crisp rounded gallery card */}
         <div
           ref={photoRef}
-          className="hero-enter-photo relative w-full max-w-[240px] will-change-transform sm:max-w-[310px] md:max-w-[360px]"
+          className="hero-enter-photo relative w-full max-w-[330px] will-change-transform sm:max-w-[340px] md:max-w-[360px]"
         >
           <div className="hero-portrait-frame relative aspect-[4/5] w-full">
             <img

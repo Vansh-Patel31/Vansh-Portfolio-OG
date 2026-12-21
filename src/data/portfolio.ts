@@ -50,6 +50,7 @@ export const products = [
     live: "https://flick-works.github.io/Flick-Pos-Website/",
     accent: "01",
     tag: "WEB APP",
+    image: "/flick-pos-logo.jpg",
   },
   {
     name: "Vansh_BloodSync",
@@ -61,6 +62,7 @@ export const products = [
     live: "https://github.com/Flick-Works/Vansh_BloodSync",
     accent: "02",
     tag: "HEALTHCARE",
+    image: "/bloodsync-preview.jpg",
   },
 ];
 
