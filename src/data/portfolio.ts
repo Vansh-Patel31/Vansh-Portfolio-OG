@@ -50,6 +50,7 @@ export const products = [
     live: "https://github.com/Flick-Works/Flick-A-Verse-Mobile",
     accent: "01",
     tag: "ANDROID APP",
+    image: "/flick-a-verse-logo.jpg",
   },
   {
     name: "Vansh_BloodSync",
