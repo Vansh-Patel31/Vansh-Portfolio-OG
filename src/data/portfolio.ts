@@ -65,6 +65,19 @@ export const products = [
     tag: "HEALTHCARE",
     image: "/bloodsync-preview.jpg",
   },
+  {
+    name: "Flick SnapCode",
+    subtitle: "Code Screenshot & Animation Studio",
+    description:
+      "A 100% client-side browser studio to create sharp code screenshots, typing animations, videos, GIFs, and extract code from images locally.",
+    stack: ["HTML", "CSS", "JavaScript", "Canvas API", "WebM / GIF"],
+    github: "https://github.com/Flick-Works/Flick-SnapCode",
+    live: "https://flick-works.github.io/Flick-SnapCode/",
+    accent: "03",
+    tag: "WEB STUDIO",
+    image: "/flick-snapcode-logo.svg",
+    imageFit: "contain",
+  },
 ];
 
 export const freelance = [
