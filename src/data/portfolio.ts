@@ -63,7 +63,7 @@ export const products = [
     live: "https://flick-works.github.io/BloodSync_React/",
     accent: "02",
     tag: "HEALTHCARE",
-    image: "/bloodsync-preview.jpg",
+    image: "/bloodsync-preview.png",
   },
   {
     name: "Flick SnapCode",
