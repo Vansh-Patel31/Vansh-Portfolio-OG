@@ -157,7 +157,7 @@ export const freelance = [
 
 export const stats = [
   {
-    value: "10+",
+    value: "15+",
     label: "Platforms Shipped",
     sub: "Web, Mobile & Desktop",
     href: "#freelance",
