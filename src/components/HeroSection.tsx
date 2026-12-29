@@ -92,7 +92,7 @@ export default function HeroSection() {
         >
           <div className="hero-portrait-frame relative aspect-[4/5] w-full">
             <img
-              src="/portrait.jpg"
+              src="/Vansh-Portfolio-OG/portrait.jpg"
               alt={`Portrait of ${profile.fullName}`}
               className="hero-portrait-img h-full w-full object-cover object-top grayscale contrast-115"
             />

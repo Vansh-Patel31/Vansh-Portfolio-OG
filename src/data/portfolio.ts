@@ -10,7 +10,7 @@ export const profile = {
   email: "mailto:hello@vanshpatel.dev",
   blogUrl: "#",
   youtubeUrl: "#",
-  portrait: "/portrait.jpg",
+  portrait: "/Vansh-Portfolio-OG/portrait.jpg",
   socials: [
     { name: "GitHub", href: "https://github.com/Vansh-Patel31" },
     { name: "X", href: "https://x.com/FlickForReal69" },
@@ -50,7 +50,7 @@ export const products = [
     live: "https://github.com/Vansh-Patel31/Flick-A-Verse-Mobile",
     accent: "01",
     tag: "ANDROID APP",
-    image: "/flick-a-verse-logo.jpg",
+    image: "/Vansh-Portfolio-OG/flick-a-verse-logo.jpg",
     imageFit: "contain",
   },
   {
@@ -63,7 +63,7 @@ export const products = [
     live: "https://vansh-patel31.github.io/BloodSync_React/",
     accent: "02",
     tag: "HEALTHCARE",
-    image: "/bloodsync-preview.png",
+    image: "/Vansh-Portfolio-OG/bloodsync-preview.png",
   },
   {
     name: "Flick SnapCode",
