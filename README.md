@@ -1,102 +1,54 @@
-# Vansh Patel — Personal Portfolio
+<div align="center">
 
-> **Full-Stack Web, Mobile & Desktop Engineer** — A modern, high-craft personal portfolio built with **Next.js 15**, **Tailwind CSS v4**, **TypeScript**, and **Lenis** smooth scrolling.
+# Vansh Patel — Portfolio *(OG / Archive Edition)*
 
-**Live Site:** [vansh-portfolio-tau-brown.vercel.app](https://vansh-portfolio-tau-brown.vercel.app/)
+> **Note:** This repository preserves the **original (OG) version** of my personal portfolio.  
+> Looking for my latest, actively updated portfolio?
+
+### 🚀 **[Visit My New Portfolio → vansh-portfolio-tau-brown.vercel.app](https://vansh-portfolio-tau-brown.vercel.app/)**
+
+![Status](https://img.shields.io/badge/Status-Archived%20%2F%20OG%20Edition-0891b2?style=for-the-badge)
+![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-22d3ee?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?style=for-the-badge&logo=typescript&logoColor=white)
+
+</div>
 
 ---
 
-## Highlights & Features
+## Live Links
 
-- **Minimal Poster Hero** — Seamless dark-mode radial portrait blend, crisp gallery card in light mode, giant parallax background typography, and scroll-depth motion.
-- **Dark & Light Mode** — Instant theme switcher persisted in `localStorage` with zero flash on load.
-- **Smooth Motion System**
-  - GPU-accelerated live scroll progress bar (`transform: scaleX`)
-  - Scroll-linked active section indicator sliding smoothly in the floating navbar
-  - Sticky card-stacking deck scroll animation for featured projects (desktop & mobile)
+| Version | URL | Status |
+|---|---|---|
+| **New Portfolio (Latest)** | **[vansh-portfolio-tau-brown.vercel.app](https://vansh-portfolio-tau-brown.vercel.app/)** | Actively Maintained |
+| **OG Portfolio (This Repo)** | **[vansh-patel31.github.io/Vansh-Portfolio-OG](https://vansh-patel31.github.io/Vansh-Portfolio-OG/)** | Archived Snapshot |
+
+---
+
+## Why Is This Repo Still Up?
+
+This is where my portfolio started — built with **Next.js 15**, **Tailwind CSS v4**, **TypeScript**, and **Lenis** smooth scrolling. I keep **`Vansh-Portfolio-OG`** public on GitHub Pages as a time capsule of the original design, animations, and build history while all new updates ship on my main portfolio.
+
+---
+
+## What Was Inside This Edition
+
+- **Minimal Poster Hero** — Seamless dark-mode radial portrait blend, gallery card in light mode, and scroll-depth parallax typography.
+- **Dark & Light Mode** — Persisted theme switcher with zero flash on load.
+- **Motion System**
+  - Live GPU-accelerated scroll progress bar (`transform: scaleX`)
+  - Scroll-linked active section indicator in the floating navbar
+  - Sticky card-stacking deck scroll animation (desktop & mobile)
   - 3D perspective tilt + radial cursor-glow cards
-  - Dual-row infinite typographic marquee (pauses on hover)
-  - Glyph-decode scramble section eyebrows & animated count-up metrics
-  - Magnetic buttons, tactile film grain overlay, and `Lenis` smooth scrolling
-- **Custom SEO & Social Previews** — Dynamic Next.js App Router favicon (`src/app/icon.tsx`) and `1200×630` Open Graph preview card (`src/app/opengraph-image.tsx`).
-- **Fully Responsive** — Tuned specifically for both desktop and mobile viewports.
-
----
-
-## Featured Sections
-
-| Section | Description |
-|---|---|
-| **Hero & Intro** | Centered studio portrait, animated `VANSH PATEL` display heading, role overview, and social links. |
-| **01 / Experience** | `Independent Builder` (`Present`) and `Software Developer Intern` at `MK SOFT. SERVICE` (`2 Months`). |
-| **02 / Projects** | Interactive filterable sticky card deck featuring **Flick-A-Verse Mobile**, **BloodSync React**, and **Flick SnapCode**. |
-| **03 / Collaborations** | Live production client websites delivered during internship at `MK SOFT. SERVICE`. |
-| **04 / Snapshot** | Key engineering highlights (`15+ Platforms Shipped`, `100% Focus on UI`, `24/7 Always Building`). |
-
----
-
-## Tech Stack
-
-- **Framework:** Next.js 15 (App Router)
-- **Language:** TypeScript
-- **Styling:** Tailwind CSS v4 + CSS Custom Properties
-- **Typography:** Space Grotesk, Inter, JetBrains Mono (`next/font/google`)
-- **Smooth Scroll:** Lenis
-- **Icons:** Lucide React
-- **Deployment:** Vercel (auto-deploys from `main`)
-
----
-
-## Project Structure
-
-```text
-src/
-├── app/
-│   ├── globals.css          # Theme tokens, animations, typography styles
-│   ├── icon.tsx             # Dynamic 32x32 favicon
-│   ├── layout.tsx           # Root layout, fonts, theme init script
-│   ├── opengraph-image.tsx  # Dynamic 1200x630 OG share card
-│   └── page.tsx             # Main portfolio page
-├── components/
-│   ├── AnimatedCounter.tsx  # Count-up stats animation
-│   ├── BootScreen.tsx       # Minimalist progress preloader
-│   ├── Header.tsx           # Floating nav with active section indicator
-│   ├── HeroSection.tsx      # Parallax hero & theme-aware portrait
-│   ├── Magnetic.tsx         # Magnetic hover pull wrapper
-│   ├── Marquee.tsx          # Dual-row infinite skill marquee
-│   ├── ProjectsSection.tsx  # Filterable sticky stacking project deck
-│   ├── ScrambleText.tsx     # Cipher-decode eyebrow animation
-│   ├── ScrollProgress.tsx   # Live top scroll progress bar
-│   ├── ScrollReveal.tsx     # IntersectionObserver reveal animation
-│   ├── SmoothScroll.tsx     # Lenis smooth scrolling setup
-│   ├── SpotlightCard.tsx    # 3D tilt + radial glow card
-│   └── ThemeToggle.tsx      # Dark / Light mode toggle
-└── data/
-    └── portfolio.ts         # Centralized profile, experience, projects & stats
-```
-
----
-
-## Local Development
-
-```bash
-# Install dependencies
-npm install
-
-# Run local dev server
-npm run dev
-
-# Type check
-npx tsc --noEmit
-
-# Production build
-npm run build
-```
+  - Dual-row infinite tech marquee (pauses on hover)
+  - Cipher-decode scramble section eyebrows & count-up metrics
+  - Magnetic buttons, subtle film grain overlay, and `Lenis` smooth scroll
 
 ---
 
 ## Connect
 
+- **New Portfolio:** [vansh-portfolio-tau-brown.vercel.app](https://vansh-portfolio-tau-brown.vercel.app/)
 - **GitHub:** [github.com/Vansh-Patel31](https://github.com/Vansh-Patel31)
 - **X (Twitter):** [x.com/FlickForReal69](https://x.com/FlickForReal69)
 - **Instagram:** [instagram.com/Vansh._.patel31](https://instagram.com/Vansh._.patel31)
@@ -105,6 +57,6 @@ npm run build
 
 ## License
 
-**All Rights Reserved — Copyright (c) 2026 Flick (Vansh Patel / Vansh-Patel31)**
+**All Rights Reserved — Copyright (c) 2026 Flick (Vansh Patel)**
 
-This repository is public for **viewing and evaluation only**. You may not copy, modify, redistribute, or reuse any part of this codebase, design, or assets without prior written permission. See the [LICENSE](./LICENSE) file for full terms.
+This repository is public for **viewing and evaluation only**. Written permission is required before copying, modifying, redistributing, or reusing any code, design, or media assets. See [LICENSE](./LICENSE) for full terms.
