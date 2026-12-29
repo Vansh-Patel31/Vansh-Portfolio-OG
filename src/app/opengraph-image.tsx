@@ -53,7 +53,7 @@ export default function OpenGraphImage() {
               borderRadius: "999px",
             }}
           >
-            github.com/Flick-Works
+            github.com/Vansh-Patel31
           </span>
         </div>
 

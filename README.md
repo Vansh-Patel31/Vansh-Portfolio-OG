@@ -97,7 +97,7 @@ npm run build
 
 ## Connect
 
-- **GitHub:** [github.com/Flick-Works](https://github.com/Flick-Works)
+- **GitHub:** [github.com/Vansh-Patel31](https://github.com/Vansh-Patel31)
 - **X (Twitter):** [x.com/FlickForReal69](https://x.com/FlickForReal69)
 - **Instagram:** [instagram.com/Vansh._.patel31](https://instagram.com/Vansh._.patel31)
 
@@ -105,6 +105,6 @@ npm run build
 
 ## License
 
-**All Rights Reserved — Copyright (c) 2026 Flick (Vansh Patel / Flick-Works)**
+**All Rights Reserved — Copyright (c) 2026 Flick (Vansh Patel / Vansh-Patel31)**
 
 This repository is public for **viewing and evaluation only**. You may not copy, modify, redistribute, or reuse any part of this codebase, design, or assets without prior written permission. See the [LICENSE](./LICENSE) file for full terms.

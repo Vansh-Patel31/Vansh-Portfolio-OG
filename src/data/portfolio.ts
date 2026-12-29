@@ -5,14 +5,14 @@ export const profile = {
   handle: "~/vansh",
   role: "Full-Stack Web, Mobile & Desktop Engineer",
   tagline: "I build fast, clean software",
-  githubUsername: "Flick-Works",
-  githubUrl: "https://github.com/Flick-Works",
+  githubUsername: "Vansh-Patel31",
+  githubUrl: "https://github.com/Vansh-Patel31",
   email: "mailto:hello@vanshpatel.dev",
   blogUrl: "#",
   youtubeUrl: "#",
   portrait: "/portrait.jpg",
   socials: [
-    { name: "GitHub", href: "https://github.com/Flick-Works" },
+    { name: "GitHub", href: "https://github.com/Vansh-Patel31" },
     { name: "X", href: "https://x.com/FlickForReal69" },
     { name: "Instagram", href: "https://instagram.com/Vansh._.patel31" },
   ],
@@ -46,8 +46,8 @@ export const products = [
     description:
       "A sleek native Android app built with Kotlin, Jetpack Compose, and Firebase — featuring cloud sync, offline caching, TVMaze search & autofill, and Google Sign-In.",
     stack: ["Kotlin", "Jetpack Compose", "Firebase", "TVMaze API", "Android"],
-    github: "https://github.com/Flick-Works/Flick-A-Verse-Mobile",
-    live: "https://github.com/Flick-Works/Flick-A-Verse-Mobile",
+    github: "https://github.com/Vansh-Patel31/Flick-A-Verse-Mobile",
+    live: "https://github.com/Vansh-Patel31/Flick-A-Verse-Mobile",
     accent: "01",
     tag: "ANDROID APP",
     image: "/flick-a-verse-logo.jpg",
@@ -59,8 +59,8 @@ export const products = [
     description:
       "A real-time platform connecting donors, hospitals, and blood banks with ABO/Rh compatibility matching, OpenStreetMap GPS search, QR-verified printable certificates, and RLS-hardened Supabase security.",
     stack: ["React", "Vite", "Supabase", "PostgreSQL", "Leaflet / OSM"],
-    github: "https://github.com/Flick-Works/BloodSync_React",
-    live: "https://flick-works.github.io/BloodSync_React/",
+    github: "https://github.com/Vansh-Patel31/BloodSync_React",
+    live: "https://vansh-patel31.github.io/BloodSync_React/",
     accent: "02",
     tag: "HEALTHCARE",
     image: "/bloodsync-preview.png",
@@ -71,8 +71,8 @@ export const products = [
     description:
       "A 100% client-side browser studio to create sharp code screenshots, typing animations, videos, GIFs, and extract code from images locally.",
     stack: ["HTML", "CSS", "JavaScript", "Canvas API", "WebM / GIF"],
-    github: "https://github.com/Flick-Works/Flick-SnapCode",
-    live: "https://flick-works.github.io/Flick-SnapCode/",
+    github: "https://github.com/Vansh-Patel31/Flick-SnapCode",
+    live: "https://vansh-patel31.github.io/Flick-SnapCode/",
     accent: "03",
     tag: "WEB STUDIO",
     image: "/flick-snapcode-logo.svg",
@@ -211,5 +211,5 @@ export const recents = {
 export const certificates = [
   { title: "Full-Stack Web Development", issuer: "Add certificate", year: "2026", href: "#" },
   { title: "Mobile App Development (Android)", issuer: "Add certificate", year: "2026", href: "#" },
-  { title: "Software Engineering Internship", issuer: "Flick-Works", year: "2026", href: "https://github.com/Flick-Works/Vansh_Internship" },
+  { title: "Software Engineering Internship", issuer: "Vansh-Patel31", year: "2026", href: "https://github.com/Vansh-Patel31/Vansh_Internship" },
 ];
